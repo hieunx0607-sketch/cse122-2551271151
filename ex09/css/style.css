@@ -1,0 +1,104 @@
+:root {
+    --xanh: #1565C0;
+    --xanh-tham: #0d3f7a;
+    --vi-ngan: #e3eef5;
+}
+
+body {
+    margin: 0;
+    padding: 24px;
+    display: flex;
+    justify-content: center;
+    background-color: #F0F4F8;
+    font-family: Arial, sans-serif;
+}
+
+.the-cv {
+    width: 860px;
+    flex-shrink: 0;
+    display: grid;
+    grid-template-columns: 280px 1fr;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+}
+
+.cot-trai {
+    padding: 28px 24px;
+    background: linear-gradient(180deg, var(--xanh), var(--xanh-tham));
+    color: #FFFFFF;
+}
+
+.avatar {
+    width: 110px;
+    height: 110px;
+    margin: 0 auto 16px;
+    border-radius: 50%;
+    background-color: #FFFFFF;
+    color: var(--xanh);
+    font-size: 40px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.ho-ten {
+    margin: 0;
+    font-size: 22px;
+    text-align: center;
+}
+
+.chuc-danh {
+    margin: 4px 0 20px;
+    text-align: center;
+}
+
+.lien-he {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    line-height: 1.9;
+}
+
+.cot-phai {
+    padding: 28px 32px;
+    background-color: #FFFFFF;
+}
+
+.cot-phai h3 {
+    margin: 20px 0 10px;
+    padding-bottom: 6px;
+    color: var(--xanh);
+    border-bottom: 2px solid var(--vi-ngan);
+}
+
+.cot-phai h3:first-child {
+    margin-top: 0;
+}
+
+.cot-phai p {
+    margin: 0;
+    line-height: 1.6;
+}
+
+.ky-nang {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.ky-nang li {
+    padding: 6px 14px;
+    border-radius: 999px;
+    background-color: var(--vi-ngan);
+    color: var(--xanh-tham);
+    font-weight: bold;
+}
+
+.lien-ket a {
+    color: var(--xanh);
+}
