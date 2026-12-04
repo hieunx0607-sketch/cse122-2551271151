@@ -1,0 +1,61 @@
+:root {
+    --xanh-bien-1: #7ec8e3;
+    --xanh-bien-2: #0a5c8a;
+    --xanh-dam: #0b3d5c;
+    --trang: #FFFFFF;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(180deg, var(--xanh-bien-1), var(--xanh-bien-2));
+    font-family: Arial, sans-serif;
+}
+
+.bai-viet {
+    width: 820px;
+    padding: 28px;
+    background-color: rgba(255, 255, 255, 0.95);
+    border-radius: 10px;
+    box-shadow: 0 16px 40px rgba(0, 0, 0, 0.35);
+}
+
+.bai-viet h1 {
+    margin: 0 0 18px;
+    color: var(--xanh-dam);
+    text-align: center;
+}
+
+.sapo {
+    margin: 0 0 20px;
+    padding: 14px 18px;
+    background-color: var(--xanh-dam);
+    color: var(--trang);
+    font-style: italic;
+    border-radius: 6px;
+}
+
+.than-bai {
+    margin: 0 0 14px;
+    line-height: 1.6;
+    text-align: justify;
+}
+
+.than-bai::first-letter {
+    float: left;
+    font-size: 3rem;
+    font-weight: bold;
+    color: var(--xanh-dam);
+    line-height: 0.85;
+    padding: 0.1rem 0.4rem 0 0;
+}
+
+.anh-noi {
+    float: right;
+    width: 300px;
+    margin: 0 0 14px 18px;
+    border-radius: 6px;
+}
