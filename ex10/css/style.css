@@ -1,0 +1,116 @@
+:root {
+    --xanh-c0-vit: #0f766e;
+    --xam-nut: #e2e8f0;
+}
+
+body {
+    margin: 0;
+    padding: 24px;
+    display: flex;
+    justify-content: center;
+    background-color: #f1f5f9;
+    font-family: Arial, sans-serif;
+}
+
+.the-form {
+    width: 660px;
+    flex-shrink: 0;
+    background-color: #FFFFFF;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+}
+
+.the-form header {
+    background-color: var(--xanh-c0-vit);
+    color: #FFFFFF;
+    padding: 20px 26px;
+}
+
+.the-form header h1 {
+    margin: 0;
+    font-size: 24px;
+}
+
+.the-form header p {
+    margin: 6px 0 0;
+}
+
+.noi-dung {
+    padding: 22px 26px 26px;
+}
+
+.dong-2-cot {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+
+.o-truong {
+    margin-bottom: 16px;
+}
+
+.o-truong label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: bold;
+    color: #1f2937;
+}
+
+.o-truong input[type="text"],
+.o-truong input[type="email"],
+.o-truong input[type="tel"],
+.o-truong select,
+.o-truong textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 9px 10px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 14px;
+}
+
+.o-truong textarea {
+    resize: vertical;
+}
+
+.o-truong input:focus,
+.o-truong select:focus,
+.o-truong textarea:focus {
+    outline: none;
+    border-color: var(--xanh-c0-vit);
+}
+
+.dong-dong-y {
+    margin: 0 0 18px;
+}
+
+.dong-dong-y label {
+    font-weight: normal;
+}
+
+.dong-nut {
+    display: flex;
+    gap: 12px;
+}
+
+.nut-gui,
+.nut-lai {
+    padding: 10px 22px;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.nut-gui {
+    background-color: var(--xanh-c0-vit);
+    color: #FFFFFF;
+}
+
+.nut-lai {
+    background-color: var(--xam-nut);
+    color: #1f2937;
+}
